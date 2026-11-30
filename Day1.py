@@ -1,4 +1,4 @@
 import re
 
-with open("inputs/Day1.txt") as file:
+with open("input.txt") as file:
     data = file.read()
