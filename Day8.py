@@ -1,5 +1,8 @@
 with open("input.txt") as file:
     data = file.read().split("\n")
+
+# note: I think this has a very low chance of not working for certain inputs so if that's the case, sucks to be you
+
 import math
 p = data[0].split(" ")[1]
 s = int(data[1].split(" ")[2]) + 100000000000000
